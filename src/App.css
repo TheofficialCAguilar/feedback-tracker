@@ -28,11 +28,6 @@ h2 {
   padding-bottom: 6px;
 }
 
-.subtitle {
-  color: #c9b8a6;
-  margin-top: 0;
-}
-
 .buttons {
   display: flex;
   gap: 12px;
