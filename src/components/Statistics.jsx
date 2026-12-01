@@ -1,7 +1,7 @@
 import StatisticLine from './StatisticLine.jsx'
 
-const Statistics = ({ espresso, latte, coldBrew }) => {
-  const total = espresso + latte + coldBrew
+const Statistics = ({ latte, cappuccino, coldBrew, matcha }) => {
+  const total = latte + cappuccino + coldBrew + matcha
   if (total === 0) {
     return <p className="empty">No data collected yet</p>
   }
