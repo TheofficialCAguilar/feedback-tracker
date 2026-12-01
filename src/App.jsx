@@ -15,7 +15,7 @@ const App = () => {
 
   return (
     <main className="app">
-      <h1>Which drink will the cafe make you today?</h1>
+      <h1>What drink are you having today?</h1>
 
       <h2>Pick your drink</h2>
       <div className="buttons">
