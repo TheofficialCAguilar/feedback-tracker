@@ -4,30 +4,34 @@ import Statistics from './components/Statistics.jsx'
 import './App.css'
 
 const App = () => {
-  // State lives here, in the parent component: one counter per category.
-  const [espresso, setEspresso] = useState(0)
   const [latte, setLatte] = useState(0)
+  const [cappuccino, setCappuccino] = useState(0)
   const [coldBrew, setColdBrew] = useState(0)
-
-  // Event handlers are written here and passed down to the buttons as props.
-  const voteEspresso = () => setEspresso(espresso + 1)
+  const [matcha, setMatcha] = useState(0)
   const voteLatte = () => setLatte(latte + 1)
+  const voteCappuccino = () => setCappuccino(cappuccino + 1)
   const voteColdBrew = () => setColdBrew(coldBrew + 1)
+  const voteMatcha = () => setMatcha(matcha + 1)
 
   return (
     <main className="app">
-      <h1>Which drink should the cafe push this week?</h1>
-      <p className="subtitle">Pick your favorite. The tally updates as votes come in.</p>
+      <h1>Which drink will the cafe make you today?</h1>
 
-      <h2>Cast your vote</h2>
+      <h2>Pick your drink</h2>
       <div className="buttons">
-        <Button handleClick={voteEspresso} text="Espresso" />
         <Button handleClick={voteLatte} text="Latte" />
+        <Button handleClick={voteCappuccino} text="Cappuccino" />
         <Button handleClick={voteColdBrew} text="Cold Brew" />
+        <Button handleClick={voteMatcha} text="Matcha" />
       </div>
 
       <h2>Statistics</h2>
-      <Statistics espresso={espresso} latte={latte} coldBrew={coldBrew} />
+      <Statistics
+        latte={latte}
+        cappuccino={cappuccino}
+        coldBrew={coldBrew}
+        matcha={matcha}
+      />
     </main>
   )
 }
